@@ -1,0 +1,13 @@
+1. Copy mphuzisi.css and mphuzisi_header.php into /mphuzisitsi_2026/ (next to the pages).
+2. At the top of <body> in dashboard.php, quiz_dashboard.php and tutor.php:
+
+   <?php
+   $mpTitle  = 'Mphuzisi Quiz';
+   $mpSub    = 'Practice and track your progress';
+   $mpNav    = ['dashboard.php'=>'Dashboard','quiz_dashboard.php'=>'Quizzes','tutor.php'=>'Tutor'];
+   $mpActive = 'quiz_dashboard.php';
+   include 'mphuzisi_header.php';
+   ?>
+   <main class="mp-wrap"> ...your existing content in <section class="card"> blocks... </main>
+
+3. Swap old button/table/input classes for: .btn .btn-primary .btn-danger, .card, .chip, table.

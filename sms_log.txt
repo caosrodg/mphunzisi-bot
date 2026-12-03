@@ -1,0 +1,11 @@
+2026-11-25T08:36:09+00:00 SKIPPED non-person sender: Airtel
+2026-11-29T08:16:25+00:00 SKIPPED non-person sender: Airtel
+2026-11-29T08:16:29+00:00 SKIPPED non-person sender: Airtel
+2026-11-29T08:16:30+00:00 SKIPPED non-person sender: AIRTEL
+2026-12-01T10:51:53+00:00 TEST EVENT OK (no reply sent)
+2026-12-01T10:52:32+00:00 TEST EVENT OK (no reply sent)
+2026-12-01T12:47:19+00:00 SKIPPED non-person sender: Voice Offer
+2026-12-01T14:22:53+00:00 TEST EVENT OK (no reply sent)
+2026-12-02T17:33:31+00:00 SKIPPED non-person sender: TNM
+2026-12-02T18:56:00+00:00 SKIPPED non-person sender: TNM
+2026-12-02T20:44:51+00:00 TEST EVENT OK (no reply sent)
